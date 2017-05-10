@@ -31,11 +31,11 @@ GET /api/v1/reports/survivors/infected	Percentage of infected survivors
 
 #### Survivors 
 ```
-GET /api/v1/survivors	     List survivors
-GET /api/v1/survivors/:id    Get a single survivor
-POST /api/v1/survivors	     Create a new survivor
+GET   /api/v1/survivors	     List survivors
+GET   /api/v1/survivors/:id    Get a single survivor
+POST  /api/v1/survivors	     Create a new survivor
 PATCH /api/v1/survivors/:id  Update survivor location
-PUT /api/v1/survivors/:id    Update survivor location
+PUT   /api/v1/survivors/:id    Update survivor location
 ```
 
 #### Trade 
